@@ -3,27 +3,55 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Stack+Sans+Headline&display=swap" rel="stylesheet">
     <title>Cofre Semanal</title>
     <link rel="stylesheet" href="./css/style.css">
 </head>
-<body>
-    <main class="page">
-        <header class="hero">
-            <p class="hero__intro">Bem vindo(a) à sua interface do Cofre Semanal, para poder começar a depositar, por favor realize seu cadastro com as informações solicitadas abaixo</p>
-        </header>
+<body class="min-h-screen bg-emerald-200 text-slate-900">
+    <main class="mx-auto flex min-h-screen max-w-5xl items-center justify-center px-4 py-10">
+        <section class="w-full rounded-[28px] border-4 border-emerald-500 bg-emerald-50/95 p-8 shadow-[0_24px_80px_rgba(0,0,0,0.18)] backdrop-blur-sm sm:p-10">
+            <div class="space-y-8">
+                <div class="rounded-3xl border-2 border-emerald-500 bg-emerald-100/90 p-6 text-center shadow-inner shadow-emerald-200/70 sm:p-8">
+                    <p class="mx-auto max-w-3xl text-base font-semibold leading-7 text-slate-900 sm:text-lg">
+                        Bem vindo(a) à sua interface do Cofre Semanal, para poder começar a depositar, por favor realize seu cadastro com as informações solicitadas abaixo.
+                    </p>
+                </div>
 
-        <section class="question">
-            <p class="question__subtitle">Renda mensal em número de salários mínimos</p>
-            <p class="question__description">Dentre as opções abaixo, selecione a que melhor representa seu rendimento mensal:</p>
-            <ul class="options">
-                <li>Entre 1 a 05</li>
-                <li>Entre 5 a 10</li>
-                <li>Entre 10 a 15</li>
-                <li>Acima de 15</li>
-            </ul>
+                <div class="space-y-4 text-center">
+                    <p class="text-3xl font-semibold italic text-slate-900 sm:text-4xl">Renda mensal em número de salários mínimos</p>
+                    <p class="mx-auto max-w-2xl text-base leading-8 text-slate-700 sm:text-lg">
+                        Dentre as opções abaixo, selecione a que melhor representa seu rendimento mensal:
+                    </p>
+                </div>
+
+                <ul class="grid gap-4 sm:grid-cols-2">
+                    <li class="relative rounded-[22px] border border-emerald-300 bg-white/90 p-5 pl-12 text-left text-lg font-semibold text-slate-900 shadow-sm ring-1 ring-slate-200">
+                        <span class="absolute left-5 top-1/2 -translate-y-1/2 text-3xl text-amber-400">★</span>
+                        Entre 1 a 05
+                    </li>
+                    <li class="relative rounded-[22px] border border-emerald-300 bg-white/90 p-5 pl-12 text-left text-lg font-semibold text-slate-900 shadow-sm ring-1 ring-slate-200">
+                        <span class="absolute left-5 top-1/2 -translate-y-1/2 text-3xl text-amber-400">★</span>
+                        Entre 5 a 10
+                    </li>
+                    <li class="relative rounded-[22px] border border-emerald-300 bg-white/90 p-5 pl-12 text-left text-lg font-semibold text-slate-900 shadow-sm ring-1 ring-slate-200">
+                        <span class="absolute left-5 top-1/2 -translate-y-1/2 text-3xl text-amber-400">★</span>
+                        Entre 10 a 15
+                    </li>
+                    <li class="relative rounded-[22px] border border-emerald-300 bg-white/90 p-5 pl-12 text-left text-lg font-semibold text-slate-900 shadow-sm ring-1 ring-slate-200">
+                        <span class="absolute left-5 top-1/2 -translate-y-1/2 text-3xl text-amber-400">★</span>
+                        Acima de 15
+                    </li>
+                </ul>
+
+                <div class="pt-2 text-center">
+                    <a href="#" class="inline-flex items-center justify-center rounded-full bg-emerald-600 px-8 py-4 text-base font-semibold text-white shadow-lg shadow-emerald-500/30 transition duration-300 hover:bg-emerald-700">
+                        Começar a economizar
+                    </a>
+                </div>
+            </div>
         </section>
     </main>
 </body>
